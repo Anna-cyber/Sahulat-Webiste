@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- ========== META & PAGE TITLE ========== -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Providers - Sahulat</title>
+
+  <!-- ========== FONTS & STYLES ========== -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ========== HEADER / NAVBAR ========== -->
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="brand">
+        <img src="images/home-logo.png" alt="" class="home-logo">
+        <span class="brand-text">
+          <img src="images/Logo.png" alt="Sahulat" class="logo-img">
+          <small>one app for everyday services</small>
+        </span>
+      </a>
+
+      <nav class="menu" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="providers.html" class="active">Providers</a>
+        <a href="booking.html">My Bookings</a>
+      </nav>
+
+      <a class="btn signin-btn" href="signin.html">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="12" cy="8" r="4" />
+          <path d="M4 21c1.5-3.5 4.5-5 8-5s6.5 1.5 8 5" stroke-linecap="round" />
+        </svg>
+        <span>Sign in</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- ========== MAIN CONTENT ========== -->
+  <main>
+
+    <!-- ========== PAGE TITLE ========== -->
+    <section class="page-title">
+      <div class="container">
+        <h1>Providers</h1>
+        <p>Verified professionals across Karachi. Filter by category and area.</p>
+      </div>
+    </section>
+
+    <!-- ========== LISTING & FILTERS ========== -->
+    <section class="section">
+      <div class="container listing">
+
+        <input type="radio" name="category" id="cat-all" checked>
+        <input type="radio" name="category" id="cat-electrician">
+        <input type="radio" name="category" id="cat-plumber">
+        <input type="radio" name="category" id="cat-cleaner">
+        <input type="radio" name="category" id="cat-ac">
+
+        <input type="radio" name="area" id="area-all" checked>
+        <input type="radio" name="area" id="area-gulshan">
+        <input type="radio" name="area" id="area-dha">
+        <input type="radio" name="area" id="area-nazimabad">
+        <input type="radio" name="area" id="area-clifton">
+
+        <div class="filters">
+          <p>Category</p>
+          <div class="row">
+            <label for="cat-all">All</label>
+            <label for="cat-electrician">Electrician</label>
+            <label for="cat-plumber">Plumber</label>
+            <label for="cat-cleaner">Cleaner</label>
+            <label for="cat-ac">AC Technician</label>
+          </div>
+
+          <p>Area</p>
+          <div class="row">
+            <label for="area-all">All areas</label>
+            <label for="area-gulshan">Gulshan-e-Iqbal</label>
+            <label for="area-dha">DHA</label>
+            <label for="area-nazimabad">North Nazimabad</label>
+            <label for="area-clifton">Clifton</label>
+          </div>
+        </div>
+
+        <div class="cards grid">
+
+          <!-- ===== ELECTRICIANS ===== -->
+          <div class="card electrician gulshan nazimabad">
+            <div class="provider-top">
+              <div class="pic-avatar"><img src="images/electriction.jpg" alt="Ahmed Raza, electrician"></div>
+              <div>
+                <h3>Ahmed Raza</h3>
+                <p>Electrician <span class="verified">Verified</span></p>
+              </div>
+            </div>
+            <p>Karachi - Gulshan-e-Iqbal, North Nazimabad</p>
+            <p class="rating">&#9733;&#9733;&#9733;&#9733;&#9733; 4.8 <span class="muted">(312 reviews)</span></p>
+            <p class="price">PKR 800 - PKR 3,500</p>
+            <div class="buttons">
+              <a class="btn btn-outline" href="profile.html#ahmed-raza">View profile</a>
+              <a class="btn" href="booking.html">Book now</a>
+            </div>
+          </div>
+
+          <div class="card electrician dha clifton">
+            <div class="provider-top">
+              <div class="pic-avatar"><img src="images/man3.jpg" alt="Hamza Qureshi, electrician"></div>
+              <div>
+                <h3>Hamza Qureshi</h3>
+                <p>Electrician <span class="verified">Verified</span></p>
+              </div>
+            </div>
+            <p>Karachi - DHA, Clifton</p>
+            <p class="rating">&#9733;&#9733;&#9733;&#9733;&#9733; 4.7 <span class="muted">(204 reviews)</span></p>
+            <p class="price">PKR 900 - PKR 3,800</p>
+            <div class="buttons">
+              <a class="btn btn-outline" href="profile.html#hamza-qureshi">View profile</a>
+              <a class="btn" href="booking.html">Book now</a>
+            </div>
+          </div>
+
+          <div class="card electrician nazimabad gulshan">
+            <div class="provider-top">
+              <div class="pic-avatar"><img src="images/tech.jpg" alt="Imran Siddiqui, electrician"></div>
+              <div>
+                <h3>Imran Siddiqui</h3>
+                <p>Electrician <span class="verified">Verified</span></p>
+              </div>
+            </div>
+            <p>Karachi - North Nazimabad, Gulshan-e-Iqbal</p>
+            <p class="rating">&#9733;&#9733;&#9733;&#9733;&#9733; 4.6 <span class="muted">(158 reviews)</span></p>
+            <p class="price">PKR 700 - PKR 3,200</p>
+            <div class="buttons">
+              <a class="btn btn-outline" href="profile.html#imran-siddiqui">View profile</a>
+              <a class="btn" href="booking.html">Book now</a>
+            </div>
+          </div>
+
+          <!-- ===== PLUMBERS ===== -->
+          <div class="card plumber nazimabad gulshan">
+            <div class="provider-top">
+              <div class="pic-avatar"><img src="images/plumber .jpg" alt="Bilal Ahmed, plumber"></div>
+              <div>
+                <h3>Bilal Ahmed</h3>
+                <p>Plumber <span class="verified">Verified</span></p>
+              </div>
+            </div>
+            <p>Karachi - North Nazimabad, Gulshan-e-Iqbal</p>
+            <p class="rating">&#9733;&#9733;&#9733;&#9733;&#9733; 4.9 <span class="muted">(189 reviews)</span></p>
+            <p class="price">PKR 700 - PKR 3,000</p>
+            <div class="buttons">
+              <a class="btn btn-outline" href="profile.html#bilal-ahmed">View profile</a>
+              <a class="btn" href="booking.html">Book now</a>
+            </div>
+          </div>
+
+          <div class="card plumber dha clifton">
+            <div class="provider-top">
+              <div class="pic-avatar"><img src="images/man1.jpg" alt="Saad Farooqui, plumber"></div>
+              <div>
+                <h3>Saad Farooqui</h3>
+                <p>Plumber <span class="verified">Verified</span></p>
+              </div>
+            </div>
+            <p>Karachi - DHA, Clifton</p>
+            <p class="rating">&#9733;&#9733;&#9733;&#9733;&#9733; 4.7 <span class="muted">(176 reviews)</span></p>
+            <p class="price">PKR 800 - PKR 3,300</p>
+            <div class="buttons">
+              <a class="btn btn-outline" href="profile.html#saad-farooqui">View profile</a>
+              <a class="btn" href="booking.html">Book now</a>
+            </div>
+          </div>
+
+          <div class="card plumber gulshan dha">
+            <div class="provider-top">
+              <div class="pic-avatar"><img src="images/man2.jpg" alt="Kashif Mehmood, plumber"></div>
+              <div>
+                <h3>Kashif Mehmood</h3>
+                <p>Plumber <span class="verified">Verified</span></p>
+              </div>
+            </div>
+            <p>Karachi - Gulshan-e-Iqbal, DHA</p>
+            <p class="rating">&#9733;&#9733;&#9733;&#9733;&#9733; 4.6 <span class="muted">(143 reviews)</span></p>
+            <p class="price">PKR 600 - PKR 2,800</p>
+            <div class="buttons">
+              <a class="btn btn-outline" href="profile.html#kashif-mehmood">View profile</a>
+              <a class="btn" href="booking.html">Book now</a>
+            </div>
+          </div>
+
+          <!-- ===== CLEANERS ===== -->
+          <div class="card cleaner dha clifton">
+            <div class="provider-top">
+              <div class="pic-avatar"><img src="images/cleanergirl.jpg" alt="Ayesha Khan, cleaner"></div>
+              <div>
+                <h3>Ayesha Khan</h3>
+                <p>Cleaner <span class="verified">Verified</span></p>
+              </div>
+            </div>
+            <p>Karachi - DHA, Clifton</p>
+            <p class="rating">&#9733;&#9733;&#9733;&#9733;&#9733; 4.7 <span class="muted">(245 reviews)</span></p>
+            <p class="price">PKR 2,500 - PKR 9,000</p>
+            <div class="buttons">
+              <a class="btn btn-outline" href="profile.html#ayesha-khan">View profile</a>
+              <a class="btn" href="booking.html">Book now</a>
+            </div>
+          </div>
+
+          <div class="card cleaner gulshan nazimabad">
+            <div class="provider-top">
+              <div class="pic-avatar"><img src="images/cleaner2.jpg" alt="Sana Malik, cleaner"></div>
+              <div>
+                <h3>Sana Malik</h3>
+                <p>Cleaner <span class="verified">Verified</span></p>
+              </div>
+            </div>
+            <p>Karachi - Gulshan-e-Iqbal, North Nazimabad</p>
+            <p class="rating">&#9733;&#9733;&#9733;&#9733;&#9733; 4.8 <span class="muted">(198 reviews)</span></p>
+            <p class="price">PKR 2,800 - PKR 9,500</p>
+            <div class="buttons">
+              <a class="btn btn-outline" href="profile.html#sana-malik">View profile</a>
+              <a class="btn" href="booking.html">Book now</a>
+            </div>
+          </div>
+
+          <div class="card cleaner nazimabad clifton">
+            <div class="provider-top">
+              <div class="pic-avatar"><img src="images/cleaner3.jpg" alt="Nida Hussain, cleaner"></div>
+              <div>
+                <h3>Nida Hussain</h3>
+                <p>Cleaner <span class="verified">Verified</span></p>
+              </div>
+            </div>
+            <p>Karachi - North Nazimabad, Clifton</p>
+            <p class="rating">&#9733;&#9733;&#9733;&#9733;&#9734; 4.5 <span class="muted">(121 reviews)</span></p>
+            <p class="price">PKR 2,200 - PKR 8,000</p>
+            <div class="buttons">
+              <a class="btn btn-outline" href="profile.html#nida-hussain">View profile</a>
+              <a class="btn" href="booking.html">Book now</a>
+            </div>
+          </div>
+
+          <!-- ===== AC TECHNICIANS ===== -->
+          <div class="card ac dha clifton">
+            <div class="provider-top">
+              <div class="pic-avatar"><img src="images/AC Technician.jpg" alt="Faisal Baig, AC technician"></div>
+              <div>
+                <h3>Faisal Baig</h3>
+                <p>AC Technician <span class="verified">Verified</span></p>
+              </div>
+            </div>
+            <p>Karachi - DHA, Clifton</p>
+            <p class="rating">&#9733;&#9733;&#9733;&#9733;&#9733; 4.8 <span class="muted">(267 reviews)</span></p>
+            <p class="price">PKR 1,500 - PKR 8,000</p>
+            <div class="buttons">
+              <a class="btn btn-outline" href="profile.html#faisal-baig">View profile</a>
+              <a class="btn" href="booking.html">Book now</a>
+            </div>
+          </div>
+
+          <div class="card ac gulshan nazimabad">
+            <div class="provider-top">
+              <div class="pic-avatar"><img src="images/man.jpg" alt="Usman Ghani, AC technician"></div>
+              <div>
+                <h3>Usman Ghani</h3>
+                <p>AC Technician <span class="verified">Verified</span></p>
+              </div>
+            </div>
+            <p>Karachi - Gulshan-e-Iqbal, North Nazimabad</p>
+            <p class="rating">&#9733;&#9733;&#9733;&#9733;&#9733; 4.6 <span class="muted">(172 reviews)</span></p>
+            <p class="price">PKR 1,400 - PKR 7,500</p>
+            <div class="buttons">
+              <a class="btn btn-outline" href="profile.html#usman-ghani">View profile</a>
+              <a class="btn" href="booking.html">Book now</a>
+            </div>
+          </div>
+
+          <div class="card ac gulshan dha">
+            <div class="provider-top">
+              <div class="pic-avatar"><img src="images/mann.jfif" alt="Rizwan Ali, AC technician"></div>
+              <div>
+                <h3>Rizwan Ali</h3>
+                <p>AC Technician <span class="verified">Verified</span></p>
+              </div>
+            </div>
+            <p>Karachi - Gulshan-e-Iqbal, DHA</p>
+            <p class="rating">&#9733;&#9733;&#9733;&#9733;&#9734; 4.5 <span class="muted">(109 reviews)</span></p>
+            <p class="price">PKR 1,500 - PKR 7,000</p>
+            <div class="buttons">
+              <a class="btn btn-outline" href="profile.html#rizwan-ali">View profile</a>
+              <a class="btn" href="booking.html">Book now</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div>
+        <a href="index.html">About Us</a>
+        <a href="index.html">Help &amp; Support</a>
+        <a href="index.html">Privacy Policy</a>
+        <a href="index.html">Terms of Service</a>
+      </div>
+      <p>&copy; 2026 Sahulat. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
