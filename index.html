@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- ========== META & PAGE TITLE ========== -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sahulat - Reliable home services, made simple</title>
+
+  <!-- ========== FONTS & STYLES ========== -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ========== HEADER / NAVBAR ========== -->
+  <header class="header">
+    <div class="container">
+      <!-- Brand logo -->
+      <a href="index.html" class="brand">
+        <img src="images/home-logo.png" alt="" class="home-logo">
+        <span class="brand-text">
+          <img src="images/Logo.png" alt="Sahulat" class="logo-img">
+          <small>one app for everyday services</small>
+        </span>
+      </a>
+
+      <!-- Navigation links -->
+      <nav class="menu" aria-label="Main navigation">
+        <a href="index.html" class="active">Home</a>
+        <a href="services.html">Services</a>
+        <a href="providers.html">Providers</a>
+        <a href="booking.html">My Bookings</a>
+      </nav>
+
+      <!-- Sign in button -->
+      <a class="btn signin-btn" href="signin.html">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="12" cy="8" r="4" />
+          <path d="M4 21c1.5-3.5 4.5-5 8-5s6.5 1.5 8 5" stroke-linecap="round" />
+        </svg>
+        <span>Sign in</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- ========== MAIN CONTENT ========== -->
+  <main>
+
+    <!-- ========== HERO SECTION ========== -->
+    <section class="hero">
+      <div class="container">
+        <!-- Left: heading, search, highlights -->
+        <div>
+          <span class="tag">Your home, in good hands</span>
+          <h1>Reliable home services, made simple.</h1>
+          <p class="lead">Book trusted professionals for the things your home needs.</p>
+
+          <form class="search" action="providers.html">
+            <input type="search" name="q" placeholder="What service do you need?" aria-label="Search service">
+            <button type="submit">Search</button>
+          </form>
+
+          <ul class="points">
+            <li>Verified professionals</li>
+            <li>Clear pricing</li>
+            <li>Easy booking</li>
+          </ul>
+        </div>
+
+        <!-- Right: popular services card -->
+        <div class="card">
+          <h3>Popular services</h3>
+          <p><a href="providers.html">Electrician</a> &middot; <a href="providers.html">Plumber</a> &middot; <a href="providers.html">Cleaner</a> &middot; <a href="providers.html">AC Technician</a></p>
+          <p class="muted">Serving Gulshan-e-Iqbal, DHA, North Nazimabad and Clifton.</p>
+          <a class="btn" href="providers.html">Find a professional</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CATEGORIES SECTION ========== -->
+    <section class="section">
+      <div class="container">
+        <div class="center">
+          <h2>Explore everyday services</h2>
+          <p>Everything you need, all in one place.</p>
+        </div>
+
+        <div class="grid">
+          <a class="card category" href="services.html">
+            <span class="icon">&#127968;</span>
+            <h3>Home Services</h3>
+            <p>Cleaning, repairs &amp; more</p>
+          </a>
+
+          <a class="card category" href="services.html">
+            <span class="icon">&#10084;&#65039;</span>
+            <h3>Health</h3>
+            <p>Healthcare at home</p>
+          </a>
+
+          <a class="card category" href="services.html">
+            <span class="icon">&#129534;</span>
+            <h3>Bills &amp; Top-ups</h3>
+            <p>Pay bills, recharge easily</p>
+          </a>
+
+          <a class="card category" href="services.html">
+            <span class="icon">&#127891;</span>
+            <h3>Education</h3>
+            <p>Tutoring &amp; courses</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== TRUSTED PROFESSIONALS SECTION ========== -->
+    <section class="section">
+      <div class="container">
+        <h2>Trusted professionals near you</h2>
+        <p><a href="providers.html">View all providers &rarr;</a></p>
+
+        <div class="cards grid">
+          <!-- Provider 1 -->
+          <div class="card electrician gulshan nazimabad">
+            <div class="provider-top">
+              <div class="pic-avatar"><img src="images/electriction.jpg" alt="Ahmed Raza, electrician"></div>
+              <div>
+                <h3>Ahmed Raza</h3>
+                <p>Electrician <span class="verified">Verified</span></p>
+              </div>
+            </div>
+            <p>Karachi - Gulshan-e-Iqbal, North Nazimabad</p>
+            <p class="rating">&#9733;&#9733;&#9733;&#9733;&#9733; 4.8 <span class="muted">(312 reviews)</span></p>
+            <p class="price">PKR 800 - PKR 3,500</p>
+            <div class="buttons">
+              <a class="btn btn-outline" href="profile.html#ahmed-raza">View profile</a>
+              <a class="btn" href="booking.html">Book now</a>
+            </div>
+          </div>
+
+          <!-- Provider 2 -->
+          <div class="card cleaner dha clifton">
+            <div class="provider-top">
+              <div class="pic-avatar"><img src="images/cleanergirl.jpg" alt="Ayesha Khan, cleaner"></div>
+              <div>
+                <h3>Ayesha Khan</h3>
+                <p>Cleaner <span class="verified">Verified</span></p>
+              </div>
+            </div>
+            <p>Karachi - DHA, Clifton</p>
+            <p class="rating">&#9733;&#9733;&#9733;&#9733;&#9733; 4.7 <span class="muted">(245 reviews)</span></p>
+            <p class="price">PKR 2,500 - PKR 9,000</p>
+            <div class="buttons">
+              <a class="btn btn-outline" href="profile.html#ayesha-khan">View profile</a>
+              <a class="btn" href="booking.html">Book now</a>
+            </div>
+          </div>
+
+          <!-- Provider 3 -->
+          <div class="card plumber nazimabad gulshan">
+            <div class="provider-top">
+              <div class="pic-avatar"><img src="images/plumber .jpg" alt="Bilal Ahmed, plumber"></div>
+              <div>
+                <h3>Bilal Ahmed</h3>
+                <p>Plumber <span class="verified">Verified</span></p>
+              </div>
+            </div>
+            <p>Karachi - North Nazimabad, Gulshan-e-Iqbal</p>
+            <p class="rating">&#9733;&#9733;&#9733;&#9733;&#9733; 4.9 <span class="muted">(189 reviews)</span></p>
+            <p class="price">PKR 700 - PKR 3,000</p>
+            <div class="buttons">
+              <a class="btn btn-outline" href="profile.html#bilal-ahmed">View profile</a>
+              <a class="btn" href="booking.html">Book now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div>
+        <a href="index.html">About Us</a>
+        <a href="index.html">Help &amp; Support</a>
+        <a href="index.html">Privacy Policy</a>
+        <a href="index.html">Terms of Service</a>
+      </div>
+      <p>&copy; 2026 Sahulat. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
